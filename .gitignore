@@ -5,6 +5,8 @@ build/
 dist/
 wheels/
 *.egg-info
+.gitignore
+uv.lock
 
 # Virtual environments
 .venv
